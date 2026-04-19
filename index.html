@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Expense Tracker Pro</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+    <h1>💰 Expense Tracker Pro</h1>
+
+    <input id="name" placeholder="Expense name" />
+    <input id="amount" type="number" placeholder="Amount" />
+    <input id="date" type="date" />
+    <!-- Filters -->
+<input id="search" placeholder="Search expense..." oninput="render()" />
+
+<select id="monthFilter" onchange="render()">
+    <option value="all">All Months</option>
+    <option value="0">Jan</option>
+    <option value="1">Feb</option>
+    <option value="2">Mar</option>
+    <option value="3">Apr</option>
+    <option value="4">May</option>
+    <option value="5">Jun</option>
+    <option value="6">Jul</option>
+    <option value="7">Aug</option>
+    <option value="8">Sep</option>
+    <option value="9">Oct</option>
+    <option value="10">Nov</option>
+    <option value="11">Dec</option>
+</select>
+
+<h4 id="topExpense"></h4>
+
+    <button onclick="addExpense()">Add Expense</button>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <canvas id="pieChart"></canvas>
+    <canvas id="barChart"></canvas>
+
+    <ul id="list"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

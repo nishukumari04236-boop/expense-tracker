@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Poppins;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.app{
+    width:420px;
+    padding:20px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+    text-align:center;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+/* Inputs */
+input{
+    width:90%;
+    padding:10px;
+    margin:5px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+button{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#22c55e;
+    color:white;
+    cursor:pointer;
+    margin-top:5px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* List */
+ul{
+    list-style:none;
+    margin-top:10px;
+    text-align:left;
+}
+
+li{
+    background:rgba(0,0,0,0.3);
+    margin:5px 0;
+    padding:10px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.delete{
+    background:red;
+    padding:5px 8px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* Charts */
+canvas{
+    margin-top:10px;
+}
+select{
+    width:90%;
+    padding:10px;
+    margin:5px 0;
+    border-radius:10px;
+    border:none;
+}
